@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Forger's Ledger — a spot-the-difference case</title>
+<link rel="stylesheet" href="src/style.css"></head>
+<body>
+<div id="room">
+  <div id="spotL"></div><div id="spotR"></div>
+  <header>
+    <div id="titleplate">
+      <div class="tp-small">HARTLEY &amp; VANE · FINE ART INSURANCE · EST. 1881</div>
+      <h1>The Forger's Ledger</h1>
+      <div class="tp-small" id="caseline">CASE № 47 — prove the copy. Pin every discrepancy.</div>
+    </div>
+    <div id="watch"><div id="watchface"><span id="clock">3:00</span></div><div class="cap">TIME</div></div>
+    <div id="seals"><div id="sealrow"></div><div class="cap" id="remaincap">7 DISCREPANCIES REMAIN</div></div>
+    <div id="scorebox"><div id="score">0</div><div class="cap">LEDGER SCORE <span id="combo"></span></div></div>
+  </header>
+  <main>
+    <figure class="frame" id="frameA">
+      <div class="gilt"><canvas id="cvA" width="520" height="420"></canvas><canvas id="mkA" class="marks" width="520" height="420"></canvas></div>
+      <figcaption><b>PLATE I</b> · as catalogued, 1897</figcaption>
+    </figure>
+    <div id="divider"><div id="vs">vs</div><div id="prog"></div></div>
+    <figure class="frame" id="frameB">
+      <div class="gilt"><canvas id="cvB" width="520" height="420"></canvas><canvas id="mkB" class="marks" width="520" height="420"></canvas></div>
+      <figcaption><b>PLATE II</b> · as found tonight</figcaption>
+    </figure>
+  </main>
+  <footer>
+    <div id="ledger">
+      <div class="led-head">INVESTIGATOR'S NOTES</div>
+      <ol id="notes"><li class="dim">Nothing pinned yet. Study both plates…</li></ol></div>
+    <div id="tools">
+      <button id="btnLens" class="tool on">🔍 Lens <small>L</small></button>
+      <button id="btnBlink" class="tool">◐ Hold to Blink <small>Space</small></button>
+      <button id="btnHint" class="tool">✦ Flash powder <small>H · −150</small></button>
+      <button id="btnPause" class="tool">❚❚ <small>P</small></button>
+      <div id="cases"></div>
+    </div>
+  </footer>
+  <div id="lens"><canvas id="lensCv" width="180" height="180"></canvas></div>
+  <div id="toast"></div>
+  <div id="overlay" class="hidden"><div id="card"></div></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body></html>
